@@ -81,8 +81,7 @@ object I18n {
             TH -> I18nPacks.packTh()
             FA -> I18nPacks.packFa()
             JA -> I18nPacks.packJa()
-            TR -> I18nPacks.packTr()
-            PL -> I18nPacks.packPl()
+            TR -> I18nPacks.packTr() 
             else -> null
         }
     }
