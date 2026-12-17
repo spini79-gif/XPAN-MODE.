@@ -29,6 +29,7 @@ jobs:
           unzip -q Xpan-Mode.zip -d /tmp/src
           ls /tmp/src
           test -f /tmp/src/Xpan-Mode/settings.gradle.kts
+          cp app/src/main/java/com/xpanmode/app/I18n.kt /tmp/src/Xpan-Mode/app/src/main/java/com/xpanmode/app/I18n.kt
 
       - uses: actions/setup-java@v4
         with:
