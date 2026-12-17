@@ -2,6 +2,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
     <uses-feature android:name="android.hardware.camera" android:required="true" />
 
     <application
@@ -16,12 +18,235 @@
             android:name=".MainActivity"
             android:exported="true"
             android:launchMode="singleTask"
-            android:screenOrientation="sensorLandscape"
-            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize|density">
+            android:screenOrientation="landscape"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize|density" />
+
+        <activity-alias
+            android:name=".LauncherDefault"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher"
+            android:roundIcon="@mipmap/ic_launcher_round"
+            android:label="@string/app_name"
+            android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-        </activity>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".LauncherNoel1"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_noel_1"
+            android:roundIcon="@mipmap/ic_launcher_noel_1"
+            android:label="@string/app_name"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".LauncherNoel2"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_noel_2"
+            android:roundIcon="@mipmap/ic_launcher_noel_2"
+            android:label="@string/app_name"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".LauncherNoel3"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_noel_3"
+            android:roundIcon="@mipmap/ic_launcher_noel_3"
+            android:label="@string/app_name"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".LauncherNoel4"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_noel_4"
+            android:roundIcon="@mipmap/ic_launcher_noel_4"
+            android:label="@string/app_name"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".LauncherNoel5"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_noel_5"
+            android:roundIcon="@mipmap/ic_launcher_noel_5"
+            android:label="@string/app_name"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".LauncherNoel6"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_noel_6"
+            android:roundIcon="@mipmap/ic_launcher_noel_6"
+            android:label="@string/app_name"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".LauncherNoel7"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_noel_7"
+            android:roundIcon="@mipmap/ic_launcher_noel_7"
+            android:label="@string/app_name"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".LauncherNoel8"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_noel_8"
+            android:roundIcon="@mipmap/ic_launcher_noel_8"
+            android:label="@string/app_name"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".LauncherNoel9"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_noel_9"
+            android:roundIcon="@mipmap/ic_launcher_noel_9"
+            android:label="@string/app_name"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".LauncherNoel10"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_noel_10"
+            android:roundIcon="@mipmap/ic_launcher_noel_10"
+            android:label="@string/app_name"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <receiver
+            android:name=".HassleQuickBarWidget"
+            android:exported="true"
+            android:label="@string/widget_quick_bar_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_quick_bar_info" />
+        </receiver>
+
+        <receiver
+            android:name=".HassleFilmStripWidget"
+            android:exported="true"
+            android:label="@string/widget_film_strip_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_film_strip_info" />
+        </receiver>
+
+        <receiver
+            android:name=".HassleShutterDialWidget"
+            android:exported="true"
+            android:label="@string/widget_shutter_dial_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.xpanmode.app.ACTION_DIAL_SELECT" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_shutter_dial_info" />
+        </receiver>
+
+        <receiver
+            android:name=".HassleQuickBarLightWidget"
+            android:exported="true"
+            android:label="@string/widget_quick_bar_light_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_quick_bar_light_info" />
+        </receiver>
+
+        <receiver
+            android:name=".HassleFilmStripLightWidget"
+            android:exported="true"
+            android:label="@string/widget_film_strip_light_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_film_strip_light_info" />
+        </receiver>
+
+        <receiver
+            android:name=".HassleShutterDialLightWidget"
+            android:exported="true"
+            android:label="@string/widget_shutter_dial_light_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.xpanmode.app.ACTION_DIAL_SELECT" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_shutter_dial_light_info" />
+        </receiver>
     </application>
 </manifest>

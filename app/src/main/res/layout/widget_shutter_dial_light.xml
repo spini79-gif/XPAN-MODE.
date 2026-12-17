@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent">
+
+    <ImageView
+        android:id="@+id/wd_canvas"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitCenter"
+        android:contentDescription="Hasselblad Shutter Dial" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Top row: Vibrant (12h) -->
+        <FrameLayout
+            android:id="@+id/wd_top"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1.05" />
+
+        <!-- Middle row: Left (Hassle Cinema 9h) | Center (Orange Shutter Launch) | Right (Real Color 3h) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1.55"
+            android:orientation="horizontal">
+
+            <FrameLayout
+                android:id="@+id/wd_left"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.05" />
+
+            <FrameLayout
+                android:id="@+id/wd_center"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.55" />
+
+            <FrameLayout
+                android:id="@+id/wd_right"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.05" />
+        </LinearLayout>
+
+        <!-- Bottom row: Original (6h) -->
+        <FrameLayout
+            android:id="@+id/wd_bottom"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1.15" />
+    </LinearLayout>
+</FrameLayout>

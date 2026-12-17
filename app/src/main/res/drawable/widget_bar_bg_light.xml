@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer machined silver chamfer -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#E4E6EC"
+                android:centerColor="#CFD3DC"
+                android:endColor="#B6BAC4" />
+            <corners android:radius="27dp" />
+        </shape>
+    </item>
+    <!-- Bright luminous specular rim-light edge -->
+    <item android:left="1.5dp" android:top="1.5dp" android:right="1.5dp" android:bottom="2dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#FFFFFF"
+                android:endColor="#DCDFE6" />
+            <corners android:radius="25.5dp" />
+        </shape>
+    </item>
+    <!-- Satin pearl-white ceramic face -->
+    <item android:left="2.5dp" android:top="2.5dp" android:right="2.5dp" android:bottom="3dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#FAFBFD"
+                android:endColor="#E9ECF1" />
+            <corners android:radius="24.5dp" />
+        </shape>
+    </item>
+</layer-list>

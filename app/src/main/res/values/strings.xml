@@ -1,3 +1,9 @@
 <resources>
-    <string name="app_name">Xpan-Mode</string>
+    <string name="app_name">Hassle Kam.</string>
+    <string name="widget_quick_bar_name">Quick Bar · Dark</string>
+    <string name="widget_quick_bar_light_name">Quick Bar · White</string>
+    <string name="widget_film_strip_name">XPAN Strip · Dark</string>
+    <string name="widget_film_strip_light_name">XPAN Strip · White</string>
+    <string name="widget_shutter_dial_name">Shutter · Dark</string>
+    <string name="widget_shutter_dial_light_name">Shutter · White</string>
 </resources>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/wb_bg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:contentDescription="Quick Bar Background" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="10dp"
+            android:paddingEnd="9dp">
+
+            <ImageView
+                android:id="@+id/wb_logo"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1.05"
+                android:scaleType="fitCenter"
+                android:contentDescription="Hasselblad" />
+
+            <ImageView
+                android:id="@+id/wb_xpan"
+                android:layout_width="0dp"
+                android:layout_height="38dp"
+                android:layout_weight="1.14"
+                android:layout_marginStart="2dp"
+                android:layout_marginEnd="2dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="XPAN" />
+
+            <ImageView
+                android:id="@+id/wb_x2d"
+                android:layout_width="0dp"
+                android:layout_height="38dp"
+                android:layout_marginStart="2dp"
+                android:layout_marginEnd="2dp"
+                android:layout_weight="1.14"
+                android:scaleType="fitCenter"
+                android:contentDescription="X2D II" />
+
+            <ImageView
+                android:id="@+id/wb_fast"
+                android:layout_width="0dp"
+                android:layout_height="38dp"
+                android:layout_marginStart="2dp"
+                android:layout_marginEnd="2dp"
+                android:layout_weight="1.14"
+                android:scaleType="fitCenter"
+                android:contentDescription="FAST" />
+
+            <ImageView
+                android:id="@+id/wb_hq"
+                android:layout_width="0dp"
+                android:layout_height="38dp"
+                android:layout_marginStart="2dp"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1.02"
+                android:scaleType="fitCenter"
+                android:contentDescription="HQ" />
+
+            <ImageView
+                android:id="@+id/wb_shutter"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="Shutter" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>
