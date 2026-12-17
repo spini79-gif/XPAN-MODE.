@@ -491,8 +491,26 @@ object I18n {
         "Luôn bật ghép đa phơi sáng AI HDR làm lõi xử lí trên mọi chế độ chụp: cứu chi tiết bóng đèn gắt, giữ chữ rõ nét trên nền trắng và vùng tối thoáng sáng tự nhiên." to "Utrzymuje wieloklatkowy AI HDR jako rdzeń każdego trybu: ratuje jasne źródła światła, zachowuje wyraźny tekst na białym tle i otwarte cienie.",
         "LUNA.4I AI HDR tích hợp mọi chế độ" to "LUNA.4I AI HDR w każdym trybie",
         "Ghép đa phơi sáng AI HDR luôn hoạt động trên cả XPAN & X2D II: giữ rõ bóng đèn gắt và nét chữ trên nền trắng, giảm tối bóng lan xung quanh cho ảnh sáng trong tự nhiên." to "Wieloklatkowy AI HDR działa stale w XPAN i X2D II: zachowuje detale jasnych lamp i tekstu na białym tle oraz ogranicza rozlewanie się cieni.",
+        "Xong" to "Gotowe",
+        "Cài đặt" to "Ustawienia",
+        "Camera tạm dừng khi mở cài đặt để tiết kiệm pin" to "Aparat zatrzymuje się na czas otwarcia Ustawień, aby oszczędzać baterię",
+        "Bánh xe trên tay cầm: lấy nét tay" to "Pokrętło na uchwycie: ręczna ostrość",
+        "Chỉ có ở giao diện 4:3 (menu nút XPAN ▸ 4:3). Bật: vuốt bánh xe sang phải / trái để lấy nét tay (vuốt sang trái hết cỡ để về tự động lấy nét). Tắt: vuốt bánh xe để chỉnh EV (phải = sáng hơn)." to "Dostępne tylko w układzie 4:3 (menu przycisku XPAN ▸ 4:3). Wł.: przesuwaj pokrętło w prawo/lewo, aby ostrzyć ręcznie (maks. w lewo = AF). Wył.: regulacja EV (w prawo = jaśniej).",
+        "Màu thân máy: xanh rêu" to "Kolor korpusu: mchowa zieleń",
+        "Phiên bản màu xanh rêu của giao diện X2D II (thân, khối màn hình, phím, nút tiêu cự, tay cầm). Tắt: đen xám như mặc định. Áp dụng khi đóng Cài đặt." to "Zielona wersja korpusu X2D II (obudowa, ekran, przyciski, ogniskowe, uchwyt). Wył.: domyślna szaroczarna. Zmiana działa po zamknięciu Ustawień.",
+        "Thuật toán xử lí hình ảnh: LUNA. 4I" to "Silnik przetwarzania obrazu: LUNA. 4I",
+        "LUNA. 4I là bộ xử lí ảnh thế hệ mới của Hassle Kam., giúp ảnh chụp sạch hơn, rõ nét tự nhiên và có màu sắc giàu cảm xúc mà vẫn giữ tốc độ chụp nhanh." to "LUNA. 4I to silnik nowej generacji w Hassle Kam., zapewniający czystsze zdjęcia, naturalną ostrość i bogate kolory przy zachowaniu szybkości działania.",
+        "Giảm nhiễu hạt nhưng không làm bệt ảnh" to "Czystsze zdjęcia bez utraty detali",
+        "Làm sạch các hạt nhiễu ở vùng tối và mảng màu trơn, đồng thời giữ lại trọn vẹn chi tiết thật như sợi tóc, vân vải hay chữ viết." to "Usuwa szum z cieni i jednolitych powierzchni, zachowując drobne faktury, takie jak włosy, tkaniny i napisy.",
+        "Độ nét tự nhiên, không bị gắt giả" to "Naturalna ostrość bez sztucznego przeostrzenia",
+        "Tăng độ rõ ở những đường nét thật của chủ thể, hạn chế viền trắng khó chịu hay cảm giác bị chỉnh quá tay." to "Podkreśla rzeczywiste krawędzie motywu bez białych obwódek i wrażenia przesadnej obróbki.",
+        "Cân bằng ánh sáng theo môi trường" to "Inteligentne równoważenie światła",
+        "Tự nhận biết cảnh nắng gắt, trong nhà hay thiếu sáng để giảm cháy sáng ở vùng đèn/trời và giữ vùng tối sâu, rõ khối." to "Rozpoznaje ostre słońce, wnętrza i słabe światło, chroniąc światła przed przepaleniem i zachowując głębię cieni.",
+        "Bộ màu AI LUNA. 4I linh hoạt" to "Elastyczne style kolorów AI LUNA. 4I",
+        "Tích hợp sẵn 3 phong cách màu AI: Hassle Cinema (điện ảnh sâu lắng, bụi bặm), Vibrant (rực rỡ hài hòa theo bối cảnh) và Real Color (màu chân thực gần với mắt nhìn nhất)." to "Zawiera 3 style kolorów AI: Hassle Cinema (głęboki, surowy wygląd filmowy), Vibrant (wyważona żywość dopasowana do sceny) oraz Real Color (wierne oddanie barw).",
+        "Xử lí nhanh trên mọi chế độ chụp" to "Szybkie działanie w każdym trybie",
+        "Hoạt động mượt mà trên cả ảnh thường, ảnh chất lượng cao (HQ / UP) lẫn chế độ chụp nhanh để bạn bấm là có ảnh đẹp." to "Działa płynnie w trybie zwykłym, wysokiej jakości (HQ / UP) oraz szybkim, aby zdjęcia były od razu gotowe.",
     )
 }
 
 fun tr(vi: String, vararg a: Any?): String = I18n.t(vi, *a)
-
