@@ -574,8 +574,17 @@ object I18n {
         "Chạm để xem thông số các camera sau của máy." to "Dotknij, aby sprawdzić parametry tylnych aparatów.",
         "Xem lại hiệu ứng khởi động" to "Odtwórz ponownie animację startową",
         "Phát lại hoạt ảnh chào mừng Yume. và chọn chế độ" to "Odtwórz animację powitalną Yume. i wybór trybu",
+            "Tự động" to "Automatycznie",
+        "Có gì mới" to "Co nowego",
+        "Phơi sáng kép" to "Podwójna ekspozycja",
+        "Tắt" to "Wył.",
+        "Bật" to "Wł.",
+        "Quay lại giao diện XPAN" to "Powrót do interfejsu XPAN",
+        "Xong" to "Gotowe",
+        "NGÔN NGỮ / LANGUAGE" to "JĘZYK",
     )
 }
 
 fun tr(vi: String, vararg a: Any?): String = I18n.t(vi, *a)
+
 
